@@ -1,0 +1,8 @@
+Pagina web de Conecta (sitio estatico, sin gasto).
+
+Archivos: index.html (inicio), privacidad.html, logo.png, favicon.png e icono-192.png.
+
+Para actualizar la pagina en GitHub Pages (ya publicada):
+1. github.com/alernv-cloud/Conecta-servicios -> Add file -> Upload files.
+2. Arrastra TODOS los archivos de esta carpeta (se reemplazan los que ya estan) -> Commit changes.
+3. En 1-2 minutos la pagina muestra el logo nuevo (si ves el viejo, recarga con Ctrl+F5).
